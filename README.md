@@ -1,3 +1,4 @@
+
 # OpporTrack
 
 **OpporTrack** is a multi-user, AI-assisted opportunity discovery and tracking platform. It brings internships, full-time and part-time jobs, hackathons, coding competitions, scholarships and fellowships into one place — ranks them for each user with explainable match scores, and makes sure no deadline slips through.
@@ -294,3 +295,6 @@ Tests reset the `opportrack_test` database before each file and run sequentially
 - Discovery relies on curated seed data, public RSS feeds/APIs and admin-added feeds; no unrestricted scraping.
 - Match scores and eligibility notes are guidance, not guarantees; always verify on the official page.
 - Email and Google sign-in require external credentials; without them the app remains fully usable with in-app notifications and email/password auth.
+=======
+# ananya_sem3_final_fsd
+>>>>>>> ae903fe8ddd4422ff21699fb53f4f26494d0feed
